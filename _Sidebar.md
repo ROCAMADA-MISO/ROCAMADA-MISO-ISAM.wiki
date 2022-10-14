@@ -1,19 +1,16 @@
  - [[Home]]
 
-Arquitectura del proyecto
+BackLog
 - [[Arquitectura-inicial]]
-- [[Arquitectura-Sprint-1]]
-- [[Arquitectura-Sprint-2]]
+
+Inception
 
 Estimación y planeación
 - [[Formato de velocidad]] [link]()
 - [Planning Poker]()
 
-Identificación de riesgos
-- [[Formato-de-definición-de-riesgos]] [link]()
-
-Ambiente de desarrollo
-- [[Formato-de-flujo-de-trabajo]]
-
-
 Sprint 1
+
+Sprint 2
+
+Sprint 3
