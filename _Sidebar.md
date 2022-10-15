@@ -5,8 +5,11 @@ BackLog
 
 Inception
 
+Diseño Interfaces
+
+- [Figma](https://www.figma.com/file/lA3Kt3A8SzEEfcQhtUoQ3g/Vinilos?node-id=4%3A12)
+
 Estimación y planeación
-- [[Formato de velocidad]] [link]()
 - [Planning Poker]()
 
 Sprint 1
