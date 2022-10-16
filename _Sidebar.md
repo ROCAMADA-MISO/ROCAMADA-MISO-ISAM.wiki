@@ -6,6 +6,7 @@ Bitácora
 
 Inception
 
+  * [[Reglas-de-Trabajo]]
   * [[BackLog]]
   * [Planeación](https://youtu.be/e5Q8_2YKdM4)
   * [Diseño Interfaces con Figma](https://www.figma.com/file/lA3Kt3A8SzEEfcQhtUoQ3g/Vinilos?node-id=4%3A12)
