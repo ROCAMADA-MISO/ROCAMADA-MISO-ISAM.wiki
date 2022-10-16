@@ -1,0 +1,16 @@
+# Reuniones semana 1
+
+Durante la primera semana tuvimos 3 reuniones.
+
+![ReunionesSemana1](https://user-images.githubusercontent.com/78032463/196047742-b7fff3d1-d089-4bcd-b77a-4d29614d472f.png)
+
+- Durante la primera Reunión del **12 de Octubre**, nos presentamos, establecimos las las condiciones de trabajo del equipo, definimos las historias de usuarios a resolver.
+
+- Durante la segunda reunión del **13 de Octubre**, aprendimos de Daniela el uso de figma para comenzar a generar los mockup.
+
+- Durante la tercera reunión del **14 de Octubre**, completamos los detalles del backlog, estimamos los tiempos, usamos planning poker y la escala de fibonacci.
+
+[Registro reunión planning](https://youtu.be/e5Q8_2YKdM4)
+
+
+
