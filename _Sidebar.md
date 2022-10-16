@@ -1,16 +1,14 @@
  - [[Home]]
 
-BackLog
-- [[Historias de Usuarios]]
+Bitácora
+
+- [[]]
 
 Inception
 
-Diseño Interfaces
-
-- [Figma](https://www.figma.com/file/lA3Kt3A8SzEEfcQhtUoQ3g/Vinilos?node-id=4%3A12)
-
-Estimación y planeación
-- [Planning Poker]()
+  * [[BackLog]]
+  * [Planeación]()
+  * [Diseño Interfaces con Figma](https://www.figma.com/file/lA3Kt3A8SzEEfcQhtUoQ3g/Vinilos?node-id=4%3A12)
 
 Sprint 1
 
