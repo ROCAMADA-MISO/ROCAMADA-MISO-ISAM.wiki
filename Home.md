@@ -5,6 +5,6 @@ Welcome to the ROCAMADA-MISO-ISAM wiki!
 Apellidos | Nombres | Correo @uniandes.edu.co | Usuario de GitHub |
 -- | -- | -- | -- |
 Castellanos Alfonso | Lizeth Daniela | ld.castellanos@uniandes.edu.co | @danicastel |
-Bello | Manuel Felipe | @uniandes.edu.co | @manuelfel12 | 
-Parra | W. Roberto | w.parrav@uniandes.edu.co | @Roberto-Parra | 
+Bello Lopez | Manuel Felipe | m.bello@uniandes.edu.co | @manuelfel12 | 
+Parra Vásquez | W. Roberto | w.parrav@uniandes.edu.co | @Roberto-Parra | 
 Sanchez Cruz | Camilo Alejandro | ca.sanchezc12@uniandes.edu.co | @casc3798 | 
