@@ -1,4 +1,4 @@
-### Reunión Semanale
+### Reunión Semanal
 
 Reuniones Lunes 18:00 hrs Colombia
 
