@@ -1,4 +1,4 @@
-### Backlog
+### Historias seleccionadas
 
 | Identificador          | Nombre       | Descripción     | Ptos | Tareas |Responsable|
 |------------------------|--------------|-----------------|-------------|-------------|-------------|
