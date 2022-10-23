@@ -12,5 +12,9 @@ Durante la primera semana tuvimos 3 reuniones.
 
 [Registro reunión planning](https://youtu.be/e5Q8_2YKdM4)
 
+# Reunión Semana 2
 
+Durante la segunda semana nos reunimos a revisar los puntos faltantes para la entrega del inception al final de la semana 2.
+
+[Registro reunión semana 2](https://youtu.be/WMih-AAU6Hs)
 
