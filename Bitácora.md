@@ -18,3 +18,5 @@ Durante la segunda semana nos reunimos a revisar los puntos faltantes para la en
 
 [Registro reunión semana 2](https://youtu.be/WMih-AAU6Hs)
 
+# Reunión Semana 3
+
