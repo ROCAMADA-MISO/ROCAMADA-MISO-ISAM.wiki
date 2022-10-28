@@ -18,7 +18,7 @@ Se usará la herramienta Espresso para evaluar cada vista de la aplicación. Se 
 
 # Entorno de pruebas
 Las pruebas se ejecutarán en los siguientes ambientes de desarrollo
-> 1. Máquina con
+1. Máquina con
 Sistema operativo Ubuntu Ubuntu 22.04.1 LTS
 32GiB de RAM
 AMD Ryzen 7 3700X 8-Core Processor 
