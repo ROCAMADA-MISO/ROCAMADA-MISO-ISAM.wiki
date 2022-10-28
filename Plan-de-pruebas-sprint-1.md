@@ -14,3 +14,14 @@ Se usará la herramienta Espresso para evaluar cada vista de la aplicación. Se 
 | [HU01] |Consultar catálogo de álbumes  | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan   | 2| [Detalle](https://github.com/ROCAMADA-MISO/ROCAMADA-MISO-ISAM/issues/3) | @Roberto-Parra|
 | [HU03] |Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan  |2|[Detalle](https://github.com/ROCAMADA-MISO/ROCAMADA-MISO-ISAM/issues/5) | @DaniCastel |
 | [HU13] |Crear premios  | Como coleccionista quiero crear nuevos premios para asociarlos a los artistas  |1|[Detalle](https://github.com/ROCAMADA-MISO/ROCAMADA-MISO-ISAM/issues/1) | @casc3798|
+
+
+# Entorno de pruebas
+Las pruebas se ejecutarán en los siguientes ambientes de desarrollo
+1. Máquina con
+Sistema operativo Ubuntu Ubuntu 22.04.1 LTS
+32GiB de RAM
+AMD Ryzen 7 3700X 8-Core Processor 
+2. Máquina con Sistema operativo Ubuntu Ubuntu 22.04.0 LTS
+3. Máquina ROberto 
+3. Máquina Manuel
