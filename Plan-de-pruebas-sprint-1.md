@@ -22,6 +22,6 @@ Las pruebas se ejecutarán en los siguientes ambientes de desarrollo
 Sistema operativo Ubuntu Ubuntu 22.04.1 LTS
 32GiB de RAM
 AMD Ryzen 7 3700X 8-Core Processor 
-2. Máquina con Sistema operativo Ubuntu Ubuntu 22.04.0 LTS
+2. Máquina con Sistema operativo Ubuntu Ubuntu 22.04.1 LTS Procesador i9 12900k, 32GB RAM
 3. Máquina ROberto 
 3. Máquina Manuel
