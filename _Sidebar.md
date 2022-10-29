@@ -16,11 +16,11 @@
 
   * Plan de pruebas [[Plan-de-pruebas-sprint-1]]
   * Arquitectura [[Arquitectura-sprint-1]]
-  * Retrospectiva
+  * Retrospectiva [[Retrospectivas]]
 
 **Sprint 2**
 
-  * Retrospectiva
+  * Retrospectiva 
 
 **Sprint 3**
 
