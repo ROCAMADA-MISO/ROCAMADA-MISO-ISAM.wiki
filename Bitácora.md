@@ -20,3 +20,9 @@ Durante la segunda semana nos reunimos a revisar los puntos faltantes para la en
 
 # Reunión Semana 3
 
+Durante esta reunión nos pusimos de acuerdo en las puntos a completar esta semana.
+
+[Registro reunión semana 3](https://youtu.be/3lBDuPVwCps)
+
+# Reunión Semana 4
+
