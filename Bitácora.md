@@ -27,3 +27,5 @@ Durante esta reunión nos pusimos de acuerdo en las puntos a completar esta sema
 # Reunión Semana 4
 
 Durante esta semana comenzó el trabajo de desarrollo, nos reuniones vía Slack para ir viendo los avances y establecer las días de entregas para comenzar con las pruebas E2E, redefinimos los alcances de esta entrega para concentrarnos en las funcionalidades de las tareas acordadas.
+
+# Reunión Semana 5
