@@ -41,7 +41,7 @@ Las pruebas se ejecutarán en los siguientes ambientes de desarrollo
 
 - [HU13] Al presionar volver en la ventana de crear premio se vuelve al home. **Resultado Esperado**: Volver al Home.
 
-# Resultados Test con Espresso y Junit
+# Resultados Test con Espresso y JUnit4
 
 Se ejecutaron con éxito las pruebas E2E del plan de pruebas propuesto
 
