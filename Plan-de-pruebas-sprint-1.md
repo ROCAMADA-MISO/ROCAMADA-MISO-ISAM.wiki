@@ -47,6 +47,5 @@ Las pruebas se ejecutarán en los siguientes ambientes de desarrollo
 
 Se ejecutaron con éxito las pruebas E2E del plan de pruebas propuesto
 
-<img width="572" alt="Captura de pantalla 2022-11-06 a la(s) 23 03 51" src="https://user-images.githubusercontent.com/78032463/200211958-68840871-06c4-423d-96c5-a9ef78c2e6db.png">
-
+<img width="565" alt="Captura de pantalla 2022-11-06 a la(s) 23 21 40" src="https://user-images.githubusercontent.com/78032463/200213578-ad7bd6dd-1ac0-4462-aeed-3e989847c786.png">
 
