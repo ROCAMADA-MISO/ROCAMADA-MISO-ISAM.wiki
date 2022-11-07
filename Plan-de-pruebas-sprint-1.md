@@ -27,7 +27,7 @@ Las pruebas se ejecutarán en los siguientes ambientes de desarrollo
 
 # Plan de Pruebas Sprint 1
 
-- [HU01] Se espera al ingresar al home tener acceso al botón `álbumes` al dar click dará acceso a la lista de álbumes. **Resultado Esperado**: Acceder al listado de álbumes disponibles.
+- [HU01] Se espera al ingresar al home tener acceso al botón `álbumes` al dar click dará acceso a la lista de álbumes. **Resultado Esperado**: Acceder a la página y visualizar el listado de álbumes disponibles en el backend.
 
 - [HU01] Al presionar en flecha volver desde la lista de álbumes se espera volver al home. **Resultado Esperado**: Volver al Home.
 
@@ -35,7 +35,7 @@ Las pruebas se ejecutarán en los siguientes ambientes de desarrollo
 
 - [HU03] Al presionar en flecha volver desde la lista de artistas se espera volver al home. **Resultado Esperado**: Volver al Home.
 
-- [HU13] Se espera al ingresar al home tener acceso al botón crear premio, al dar click sobre el botón se navega hacia la ventana crear premio. **Resultado Esperado**: Acceder al listado de premios.
+- [HU13] Se espera al ingresar al home tener acceso al botón `crear premio`, al dar click sobre el botón se navega hacia la ventana crear premio. **Resultado Esperado**: Acceder al listado de premios.
 
 - [HU13] Al ingresar la información de los campos Organización, Nombre y Descripción se podrá presionar el botón guardar. Luego se guardar se mantiene en la misma ventana. **Resultado Esperado**: Se guarda correctamente le nuevo registros.
 
