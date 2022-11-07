@@ -48,5 +48,11 @@ Las pruebas se ejecutarán en los siguientes ambientes de desarrollo
 Se ejecutaron con éxito las pruebas E2E del plan de pruebas propuesto
 
 <p align="center">
-<img width="565" alt="Captura de pantalla 2022-11-06 a la(s) 23 21 40" src="https://user-images.githubusercontent.com/78032463/200213578-ad7bd6dd-1ac0-4462-aeed-3e989847c786.png">
+<img width="565" alt="Resultados Android Studio" src="https://user-images.githubusercontent.com/78032463/200226730-8aea3ffb-9244-4a91-b09b-d73881343344.png">
+
+<img width="1944" alt="HTML resultados" src="https://user-images.githubusercontent.com/78032463/200226763-04e595d0-28d7-43c2-84dd-152db97e63fe.png">
 </p>
+
+[Resultados en HTML](https://uniandes-my.sharepoint.com/:u:/g/personal/w_parrav_uniandes_edu_co/Eac2iULXTQtNgeDiX19Q2uIBKSyt3I8xFwYim16ux2QTlg?e=7mCB7m)
+
+
