@@ -43,3 +43,8 @@ Las pruebas se ejecutarán en los siguientes ambientes de desarrollo
 
 # Resultados Test con Espresso y Junit
 
+Se ejecutaron con éxito las pruebas E2E del plan de pruebas propuesto
+
+<img width="572" alt="Captura de pantalla 2022-11-06 a la(s) 23 03 51" src="https://user-images.githubusercontent.com/78032463/200211958-68840871-06c4-423d-96c5-a9ef78c2e6db.png">
+
+
