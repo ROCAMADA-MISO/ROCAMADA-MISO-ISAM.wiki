@@ -25,25 +25,18 @@ Las pruebas se ejecutarán en los siguientes ambientes de desarrollo
 3. Máquina con Sistema operativo Mac Os Ventura 13.0 Procesador M1 Max, 32GB RAM 
 4. Máquina con Sistema operativo Windows 10 Enterprise Procesador i7 5500U CPU, 16GB RAM
 
-# Plan de Pruebas
+# Plan de Pruebas Sprint 1
 
-- [HU01] Se espera al ingresar al home tener acceso a la grilla de álbums, al dar click sobre un álbum se puede acceder al detalle del álbum.
-- [HU01] Al presionar en ver todos en la sección de Álbumes se accederá a la ventana que muestra la lista de todos los álbumes del coleccionista.
+- [HU01] Se espera al ingresar al home tener acceso al botón `álbumes` al dar click dará acceso a la lista de álbumes. **Resultado Esperado**: Acceder al listado de álbumes disponibles.
 
-- [HU01] Al dar click sobre un álbum en la lista completa de álbumes se accede al detalle del álbum.
+- [HU01] Al presionar en flecha volver desde la lista de álbumes se espera volver al home. **Resultado Esperado**: Volver al Home.
 
-- [HU01] Al presionar en flecha volver se espera volver al home o a la lista completa de álbumes según desde donde dio click originalmente.
+- [HU03] Se espera al ingresar al home tener acceso al botón `músicos` al dar click dará acceso a la lista de músicos. **Resultado Esperado**: Acceder al listado de músicos disponibles
 
-- [HU03] Se espera al ingresar al home tener acceso a la grilla de artistas, al dar click sobre un artista se puede acceder al detalle del artista.
+- [HU03] Al presionar en flecha volver desde la lista de artistas se espera volver al home. **Resultado Esperado**: Volver al Home.
 
-- [HU03] Al presionar en ver todos en la sección de artistas se accederá a la ventana que muestra la lista de todos los artistas del coleccionista.
+- [HU13] Se espera al ingresar al home tener acceso al botón crear premio, al dar click sobre el botón se navega hacia la ventana crear premio. **Resultado Esperado**: Acceder al listado de premios.
 
-- [HU03] Al dar click sobre un artista en la lista completa de artistas se accede al detalle del artista.
+- [HU13] Al ingresar la información de los campos Organización, Nombre y Descripción se podrá presionar el botón guardar. Luego se guardar se mantiene en la misma ventana. **Resultado Esperado**: Se guarda correctamente le nuevo registros.
 
-- [HU03] Al presionar en flecha volver se espera volver al home o a la lista completa de artistas según desde donde dio click originalmente.
-
-- [HU13] Se espera al ingresar al home tener acceso al botón crear premio, al dar click sobre el botón se navega hacia la ventana crear premio.
-
-- [HU13] Al ingresar la información de los campos Organización, Nombre y Descripción se podrá presionar el botón guardar. Luego se guardar se mantiene en la misma ventana.
-
-- [HU13] Al presionar volver en la ventana de crear premio se vuelve al home.
+- [HU13] Al presionar volver en la ventana de crear premio se vuelve al home. **Resultado Esperado**: Volver al Home.
