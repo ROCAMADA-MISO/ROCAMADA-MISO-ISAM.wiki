@@ -37,11 +37,11 @@ Las pruebas se ejecutarán en los siguientes ambientes de desarrollo
 
 - [HU03] Al presionar en `flecha volver` desde la lista de músicos. **Resultado Esperado**: Volver al Home.
 
-- [HU13] Se espera al ingresar al home tener acceso al botón `crear premio`, al dar click sobre el botón se navega hacia la ventana crear premio. **Resultado Esperado**: Acceder al listado de premios.
+- [HU13] Desde el `home` dar clic al botón `crear premio`. **Resultado Esperado**: Acceder a la página Lista de premios y visualizar el listado de premios disponibles desde el backend.
 
-- [HU13] Al ingresar la información de los campos Organización, Nombre y Descripción se podrá presionar el botón guardar. Luego se guardar se mantiene en la misma ventana. **Resultado Esperado**: Se guarda correctamente le nuevo registros.
+- [HU13] Desde `crear premio`, al ingresar la información de los campos Organización, Nombre y Descripción se podrá presionar el `botón guardar`. **Resultado Esperado**: Se guarda correctamente el nuevo registro.
 
-- [HU13] Al presionar volver en la ventana de crear premio se vuelve al home. **Resultado Esperado**: Volver al Home.
+- [HU13] Al presionar en `flecha volver` desde la lista de premios. **Resultado Esperado**: Volver al Home.
 
 # Resultados Test con Espresso y JUnit4
 
