@@ -40,3 +40,6 @@ Las pruebas se ejecutarán en los siguientes ambientes de desarrollo
 - [HU13] Al ingresar la información de los campos Organización, Nombre y Descripción se podrá presionar el botón guardar. Luego se guardar se mantiene en la misma ventana. **Resultado Esperado**: Se guarda correctamente le nuevo registros.
 
 - [HU13] Al presionar volver en la ventana de crear premio se vuelve al home. **Resultado Esperado**: Volver al Home.
+
+# Resultados Test con Espresso y Junit
+
