@@ -27,13 +27,15 @@ Las pruebas se ejecutarán en los siguientes ambientes de desarrollo
 
 # Plan de Pruebas Sprint 1
 
-- [HU01] Se espera al ingresar al home tener acceso al botón `álbumes` al dar click dará acceso a la lista de álbumes. **Resultado Esperado**: Acceder a la página y visualizar el listado de álbumes disponibles en el backend.
+- [HU01] Desde el `home` dar clic al botón `álbumes`. **Resultado Esperado**: Acceder a la página Lista de álbumes y visualizar el listado de álbumes disponibles desde el backend.
 
-- [HU01] Al presionar en flecha volver desde la lista de álbumes se espera volver al home. **Resultado Esperado**: Volver al Home.
+- [HU01] Al presionar en `flecha volver` desde la lista de álbumes. **Resultado Esperado**: Volver al Home.
 
-- [HU03] Se espera al ingresar al home tener acceso al botón `músicos` al dar click dará acceso a la lista de músicos. **Resultado Esperado**: Acceder al listado de músicos disponibles
+- [HU03] Desde el `home` dar clic al botón `músicos`. **Resultado Esperado**: Acceder a la página Lista de músicos y visualizar el listado de músicos disponibles desde el backend.
 
-- [HU03] Al presionar en flecha volver desde la lista de artistas se espera volver al home. **Resultado Esperado**: Volver al Home.
+- [HU03] Desde el `home` dar clic al botón `bandas`. **Resultado Esperado**: Acceder a la página Lista de bandas y visualizar el listado de músicos disponibles desde el backend.
+
+- [HU03] Al presionar en `flecha volver` desde la lista de músicos. **Resultado Esperado**: Volver al Home.
 
 - [HU13] Se espera al ingresar al home tener acceso al botón `crear premio`, al dar click sobre el botón se navega hacia la ventana crear premio. **Resultado Esperado**: Acceder al listado de premios.
 
