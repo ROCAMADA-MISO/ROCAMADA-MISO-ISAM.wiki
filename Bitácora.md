@@ -29,3 +29,7 @@ Durante esta reunión nos pusimos de acuerdo en las puntos a completar esta sema
 Durante esta semana comenzó el trabajo de desarrollo, nos reuniones vía Slack para ir viendo los avances y establecer las días de entregas para comenzar con las pruebas E2E, redefinimos los alcances de esta entrega para concentrarnos en las funcionalidades de las tareas acordadas. Estamos teniendo problemas para desplegar las imágenes de los discos y artistas, pero lo resolveremos pronto.
 
 # Reunión Semana 5
+
+[Registro reunión semana 5](https://youtu.be/8qhXIUPo2YQ)
+
+# Reunión Semana 6
