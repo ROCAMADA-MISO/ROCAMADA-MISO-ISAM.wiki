@@ -20,7 +20,7 @@
 
 **Sprint 2**
 
-  * Retrospectiva 
+  * Retrospectiva [Retrospectiva sprint 1](https://github.com/ROCAMADA-MISO/ROCAMADA-MISO-ISAM/wiki/Restrospectiva-(sprint-1))
 
 **Sprint 3**
 
