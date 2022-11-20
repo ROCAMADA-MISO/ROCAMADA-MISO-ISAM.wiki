@@ -1,5 +1,6 @@
-# Reflexion sobre la estimación de nuestro trabajo
+# Sprint 1 
 
+Reflexion sobre la estimación de nuestro trabajo
 Antes de iniciar las historias creadas, fue necesario realizar las siguientes tareas transversales
 
 - Creación de proyecto base con la navegación, archivos de strings y colores, esta tarea tuvo una curva de aprendizaje alta y tuvo una dedicación de aproximadamente 10 horas
@@ -7,10 +8,6 @@ Antes de iniciar las historias creadas, fue necesario realizar las siguientes ta
 - Lista de premios, para crear un premio y reflejarlo, (Aproximadamente 2 horas)
 
 Con estas tareas transversales, se implemento una interfaz mucho mas sencilla de lo previsto en los Mockup, pero ofrece acceso a cada una de las funcionalidades descritas.
-
-
-## HU07 Crear Premio: 
-La estimación inicial fue de 2SP y el tiempo total invertido corresponde al estimado, con tiempo ejecutado de aproximadamente 4 horas. Las dificultades en esta estapa del proceso estan asociadas puntualmente a la implementación de formularios y proceso de aprendizaje.
 
 ## HU07 Crear Album: 
 La estimación inicial fue de 2SP y el tiempo total invertido corresponde al estimado, con tiempo ejecutado de aproximadamente 4 horas. 
@@ -20,4 +17,9 @@ La estimación inicial fue de 2 puntos de historia sin embargo el esfuerzo dado 
 
 ## HU01 Consultar catálogo de álbumes
 La estimación fue de 2 puntos de historia y se usó como guía nuestra implementación de listado de músicos y bandas
+
+
+
+## HU07 Crear Premio: 
+La estimación inicial fue de 2SP y el tiempo total invertido corresponde al estimado, con tiempo ejecutado de aproximadamente 4 horas. Las dificultades en esta estapa del proceso estan asociadas puntualmente a la implementación de formularios y proceso de aprendizaje.
 
