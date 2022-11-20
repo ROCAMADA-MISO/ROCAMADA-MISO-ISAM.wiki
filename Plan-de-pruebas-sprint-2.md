@@ -26,35 +26,36 @@ Las pruebas se ejecutarán en los siguientes ambientes de desarrollo
 3. Máquina con Sistema operativo Mac Os Ventura 13.0 Procesador M1 Max, 32GB RAM 
 4. Máquina con Sistema operativo Windows 10 Enterprise Procesador i7 5500U CPU, 16GB RAM
 
-# Plan de Pruebas Sprint 1
+# Plan de Pruebas Sprint 2
 
-- [HU01] Desde el `home` dar clic al botón `álbumes`. **Resultado Esperado**: Acceder a la página Lista de álbumes y visualizar el listado de álbumes disponibles desde el backend.
+## HU02 Consultar la información detallada de álbum
 
-- [HU01] Al presionar en `flecha volver` desde la lista de álbumes. **Resultado Esperado**: Volver al Home.
+- Desde el `home` dar clic al botón `álbumes`. 
+- Elegir un álbum del listado
+- El detalle del álbum debe ser visualizado
+**Resultado Esperado**: Acceder a la página Lista de álbumes y visualizar el listado de álbumes disponibles desde el backend.
 
-- [HU03] Desde el `home` dar clic al botón `músicos`. **Resultado Esperado**: Acceder a la página Lista de músicos y visualizar el listado de músicos disponibles desde el backend.
 
-- [HU03] Desde el `home` dar clic al botón `bandas`. **Resultado Esperado**: Acceder a la página Lista de bandas y visualizar el listado de músicos disponibles desde el backend.
+## HU04  Consultar información detallada de un artista
 
-- [HU03] Al presionar en `flecha volver` desde la lista de músicos. **Resultado Esperado**: Volver al Home.
+### Escenario 1
 
-- [HU13] Desde el `home` dar clic al botón `crear premio`. **Resultado Esperado**: Acceder a la página Lista de premios y visualizar el listado de premios disponibles desde el backend.
+- Desde el `home` dar clic al botón `Músicos`. 
+- Elegir un músico del listado
+- El detalle del músico debe ser visualizado en una nueva vista
+**Resultado Esperado**: Acceder a la página de detalle de un músico la cual trae el detalle de un músico desde el backend.
 
-- [HU13] Desde `crear premio`, al ingresar la información de los campos Organización, Nombre y Descripción se podrá presionar el `botón guardar`. **Resultado Esperado**: Se guarda correctamente el nuevo registro.
 
-- [HU13] Al presionar en `flecha volver` desde la lista de premios. **Resultado Esperado**: Volver al Home.
+### Escenario 2
 
+- Desde el `home` dar clic al botón `Bandas`. 
+- Elegir una banda del listado
+- El detalle de la banda debe ser visualizado en una nueva vista
+**Resultado Esperado**: Acceder a la página de detalle de una banda la cual trae el detalle de una banda desde el backend.
+
+
+## HU07  Crear un álbum
+- Desde el `home` dar clic al botón `Álbums`. 
 
 # Resultados Test con Espresso y JUnit4
-
-Se ejecutaron con éxito las pruebas E2E del plan de pruebas propuesto
-
-<p align="center">
-<img width="565" alt="Resultados Android Studio" src="https://user-images.githubusercontent.com/78032463/200226730-8aea3ffb-9244-4a91-b09b-d73881343344.png">
-
-<img width="1944" alt="HTML resultados" src="https://user-images.githubusercontent.com/78032463/200226763-04e595d0-28d7-43c2-84dd-152db97e63fe.png">
-</p>
-
-[Resultados en HTML](https://uniandes-my.sharepoint.com/:u:/g/personal/w_parrav_uniandes_edu_co/Eac2iULXTQtNgeDiX19Q2uIBKSyt3I8xFwYim16ux2QTlg?e=7mCB7m)
-
 
