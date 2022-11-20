@@ -23,6 +23,8 @@
   * Plan de pruebas [[Plan-de-pruebas-sprint-2]]
   * Arquitectura [[Arquitectura-sprint-2]]
   * Retrospectiva [Retrospectiva sprint 1](https://github.com/ROCAMADA-MISO/ROCAMADA-MISO-ISAM/wiki/Restrospectiva-(sprint-1))
+  * Reuniones semanales [Bitácora]
+
 
 **Sprint 3**
 
