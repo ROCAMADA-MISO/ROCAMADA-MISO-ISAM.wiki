@@ -24,7 +24,7 @@
   * Arquitectura [[Arquitectura-sprint-2]]
   * Retrospectiva [Retrospectiva sprint 1](https://github.com/ROCAMADA-MISO/ROCAMADA-MISO-ISAM/wiki/Restrospectiva-(sprint-1))
   * Reuniones semanales [[Bitácora]]
-  * Reflexión de estimación [[Estimación-sprint-2]]
+  * Reflexión de estimación [[Reflexión-de-estimaciónes]]
   * Mejoras [[Mejoras-sprint-2]]
 
 
