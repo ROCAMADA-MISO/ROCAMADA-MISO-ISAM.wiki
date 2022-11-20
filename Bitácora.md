@@ -33,3 +33,8 @@ Durante esta semana comenzó el trabajo de desarrollo, nos reuniones vía Slack 
 [Registro reunión semana 5](https://youtu.be/8qhXIUPo2YQ)
 
 # Reunión Semana 6
+Como equipo nos realizamos las siguientes actividades seguimiento vía slack
+* Seguimiento al tablero del proyecto en Github
+* Seguimiento a las actividades pendientes de la entrega, se distribuyeron en cada miembro del equipo
+* Se resolvieron los problemas de renderizado de imágenes de artistas y álbums
+
