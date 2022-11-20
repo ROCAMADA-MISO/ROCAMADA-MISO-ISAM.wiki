@@ -33,6 +33,7 @@ Las pruebas se ejecutarán en los siguientes ambientes de desarrollo
 - Desde el `home` dar clic al botón `álbumes`. 
 - Elegir un álbum del listado
 - El detalle del álbum debe ser visualizado
+
 **Resultado Esperado**: Acceder a la página Lista de álbumes y visualizar el listado de álbumes disponibles desde el backend.
 
 
@@ -43,6 +44,7 @@ Las pruebas se ejecutarán en los siguientes ambientes de desarrollo
 - Desde el `home` dar clic al botón `Músicos`. 
 - Elegir un músico del listado
 - El detalle del músico debe ser visualizado en una nueva vista
+
 **Resultado Esperado**: Acceder a la página de detalle de un músico la cual trae el detalle de un músico desde el backend.
 
 
@@ -51,6 +53,7 @@ Las pruebas se ejecutarán en los siguientes ambientes de desarrollo
 - Desde el `home` dar clic al botón `Bandas`. 
 - Elegir una banda del listado
 - El detalle de la banda debe ser visualizado en una nueva vista
+
 **Resultado Esperado**: Acceder a la página de detalle de una banda la cual trae el detalle de una banda desde el backend.
 
 
