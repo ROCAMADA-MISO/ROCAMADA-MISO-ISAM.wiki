@@ -2,6 +2,7 @@
 ![image](https://user-images.githubusercontent.com/20801879/202912245-e6763785-edff-428f-8a15-d6b73bf6b893.png)
 
 # Vista de componentes
+Se agregaron los componentes de detalle de músico, de banda y de músico
 ![image](https://user-images.githubusercontent.com/20801879/202913730-0d39e9c5-2df2-45b3-8c6d-89b7a327fb81.png)
 
 # Diagrama de clases
