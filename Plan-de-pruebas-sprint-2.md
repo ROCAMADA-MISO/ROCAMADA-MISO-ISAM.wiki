@@ -80,6 +80,7 @@ Se ejecutaron las pruebas end to end y estos fueron los resultados:
 
 Se ha grabado un video de la ejecución de todas las pruebas para mostrar el correcto funcionamiento
 https://youtu.be/e2mT4vdPzrU?t=24
+
 **Nota:** Debido a que el backend de la aplicación está desplegado en heroku, éste puede tardar unos segundos en responder el primer llamado (ocurre cuando no se ha usado el backend por unas horas)
 
 En la siguiente imágen se puede ver la ejecución exitosa de cada prueba
