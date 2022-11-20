@@ -25,6 +25,7 @@
   * Retrospectiva [Retrospectiva sprint 1](https://github.com/ROCAMADA-MISO/ROCAMADA-MISO-ISAM/wiki/Restrospectiva-(sprint-1))
   * Reuniones semanales [[Bitácora]]
   * Reflexión de estimación [[Estimación-sprint-2]]
+  * Mejoras [[Mejoras-sprint-2]]
 
 
 **Sprint 3**
