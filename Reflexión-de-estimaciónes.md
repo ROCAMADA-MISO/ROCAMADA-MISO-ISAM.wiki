@@ -13,13 +13,16 @@ Con estas tareas transversales, se implemento una interfaz mucho mas sencilla de
 La estimación inicial fue de 2SP y el tiempo total invertido corresponde al estimado, con tiempo ejecutado de aproximadamente 4 horas. 
 
 ## HU03 Consultar el listado de artistas
-La estimación inicial fue de 2 puntos de historia sin embargo el esfuerzo dado fue de aproximadamente 5 puntos de historia debido a que inicialmente realizamos una vista de artistos en donde se filtraban los músicos y bandas pero no teníamos la estructura con repositorios. Decidimos realizar un listado de Músicos y un listado de bandas separados. Nos fueron útiles los tutoriales de la clase y de Udacity.
+La estimación inicial fue de 2 puntos de historia sin embargo el esfuerzo dado fue de aproximadamente 5 puntos de historia debido a que inicialmente realizamos una vista de artistas en donde se filtraban los músicos y bandas pero no teníamos la estructura con repositorios. Decidimos realizar un listado de Músicos y un listado de bandas separados. Nos fueron útiles los tutoriales de la clase y de Udacity.
 
 ## HU01 Consultar catálogo de álbumes
-La estimación fue de 2 puntos de historia y se usó como guía nuestra implementación de listado de músicos y bandas
+La estimación fue de 2 puntos de historia y se usó como guía nuestra implementación de listado de músicos y bandas. Acá se subestimaron los ptos de historia principalmente por las dificultades iniciales de un nuevo lenguaje y framework de desarrollo, en este caso fue de aproximadamente 5 pts de historia.
+
+## HU02 Consultar detalle de álbum
+
+La estimación fue de 5 puntos de historia, en este caso dado la experiencia adquirida en el primer sprint el tiempo estimado fue más de lo que en realidad se ocupo que fueron aproximadamente de 4 pts.
 
 
-
-## HU07 Crear Premio: 
-La estimación inicial fue de 2SP y el tiempo total invertido corresponde al estimado, con tiempo ejecutado de aproximadamente 4 horas. Las dificultades en esta estapa del proceso estan asociadas puntualmente a la implementación de formularios y proceso de aprendizaje.
+## HU13 Crear Premio: 
+La estimación inicial fue de 2SP y el tiempo total invertido corresponde al estimado, con tiempo ejecutado de aproximadamente 4 horas. Las dificultades en esta etapa del proceso están asociadas puntualmente a la implementación de formularios y proceso de aprendizaje.
 
