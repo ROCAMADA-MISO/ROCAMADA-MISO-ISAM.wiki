@@ -8,7 +8,7 @@ Para las pruebas dado que no disponíamos de dispositivos físicos se hicieron c
 
 <img width="1985" alt="Captura de pantalla 2022-11-20 a la(s) 21 08 18" src="https://user-images.githubusercontent.com/78032463/202934120-dd6db815-3ba1-407a-b02a-84f65395092d.png">
 
-Se puede ver acá que en el punto más alto de la historia se llega a un uso de **19% de CPU**, además de que utilizan 39 thread
+Se puede ver acá que en el punto más alto de la historia se llega a un uso de **19% de CPU**, además de que utilizan **39 Threads**
 
 ### Uso de Memoria
 
@@ -34,4 +34,11 @@ En este caso el punto máximo de uso de red ocurre como lo esperado al presionar
 <img width="2522" alt="Captura de pantalla 2022-11-20 a la(s) 21 27 15" src="https://user-images.githubusercontent.com/78032463/202935146-a73be0eb-f7db-4b1e-a3e3-97fc876c6970.png">
 
 # Caso 2: Pixel 2 con el API versión 32
+
+### Uso de CPU
+
+En este caso se llegó ha un uso de CPU de un **20%** y **42 Threads** en comparación con Pixel 4 es un levemente superior el consumo.
+
+<img width="1931" alt="Captura de pantalla 2022-11-20 a la(s) 22 17 02" src="https://user-images.githubusercontent.com/78032463/202938504-2c928776-4618-4dc2-be7c-75498c074176.png">
+
 
