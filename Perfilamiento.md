@@ -79,3 +79,15 @@ Acá se puede ver que en el punto más alto de la historia se llega a un uso de 
 <img width="1857" alt="Captura de pantalla 2022-11-20 a la(s) 22 46 39" src="https://user-images.githubusercontent.com/78032463/202943619-6aca2bb2-1b77-43ca-b0a9-78c5cae23627.png">
 
 ### Uso de Memoria
+
+Se observa que hay una carga de memoria al iniciar la app de **123.3 MB** donde las tres principales fuentes de consumo son 
+
+- **55.5 MB** de memoria nativa, 
+- **42.8 MB** en código y 
+- **15.8 MB** de otras fuentes
+
+<img width="1498" alt="Captura de pantalla 2022-11-20 a la(s) 22 50 25" src="https://user-images.githubusercontent.com/78032463/202943874-6b48af20-5942-421c-bdde-d084783401f0.png">
+
+Luego de iniciar la aplicación el consumo baja, en el momento de ingresar a visualizar los álbumes esta ya ocupa un **total de 99.3 MB**
+
+Es superior a lo visto en el caso de Pixel 4 pero menor a Pixel 2.
