@@ -91,3 +91,19 @@ Se observa que hay una carga de memoria al iniciar la app de **123.3 MB** donde 
 Luego de iniciar la aplicación el consumo baja, en el momento de ingresar a visualizar los álbumes esta ya ocupa un **total de 99.3 MB**
 
 Es superior a lo visto en el caso de Pixel 4 pero menor a Pixel 2.
+
+### Uso de Energía
+
+Respecto al uso de energía, esta se mantuvo en un **consumo bajo**, mostrando un aumento al momento de iniciar la búsqueda de los álbumes.
+
+<img width="2322" alt="Captura de pantalla 2022-11-20 a la(s) 22 53 31" src="https://user-images.githubusercontent.com/78032463/202944163-02b53fbd-6fec-48fd-b650-aa103d76332c.png">
+
+### Uso de Red
+
+En este caso el punto máximo de uso de red ocurre como lo esperado al presionar el botón ver álbumes donde se llega a un uso de **249.8kbs** de datos recibidos y **6.4 kbs** de datos enviados.
+
+<img width="2518" alt="Captura de pantalla 2022-11-20 a la(s) 22 56 45" src="https://user-images.githubusercontent.com/78032463/202944528-22196462-7d51-46bb-bcdd-66a900ba28a8.png">
+
+En este último caso se puede ver que hubieron otros 2 threads que entraron en acción a descargar imágenes, cosa que no sucedió en los emuladores anteriores. Puede deberse al uso de un API distinto, lamentablemente no estaba disponible el API 32.
+
+En resumen se puede destacar lo variable que son los resultados pese a estar ejecutando la misma versión del código fuente, sólo variando los emuladores de distintos modelos de Pixel. Lo que demuestra lo complejo que puede ser mantener una app de calidad para todo los usuarios que la descargan.
