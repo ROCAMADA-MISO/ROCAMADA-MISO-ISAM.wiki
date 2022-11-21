@@ -2,6 +2,8 @@
 
 Para las pruebas dado que no disponíamos de dispositivos físicos se hicieron con los emuladores dispuestos por Android Studio.
 
+# Caso 1: Pixel 4
+
 Prueba usando el emulador de Pixel 4 con el API versión 32, para la historia HU01 [Consultar catálogo de álbumes]. En esta historia la app va a consultar al backend por el listado de álbumes del coleccionista, se espera se descarguen la el listado y las imágenes de cada disco.
 
 ### Uso de CPU
