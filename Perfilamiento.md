@@ -14,7 +14,10 @@ Se puede ver acá que en el punto más alto de la historia se llega a un uso de 
 
 <img width="2240" alt="Captura de pantalla 2022-11-20 a la(s) 21 11 13" src="https://user-images.githubusercontent.com/78032463/202934261-8e51c17c-5a29-4fed-b7f8-271e97b45ab3.png">
 
-Se observa que hay una carga de memoria al iniciar la app de **110.2 MB** donde las tres principales fuentes de consumo son 54.3 MB de memoria nativa, 31.4 MB en código y 15.4 MB de otras fuentes
+Se observa que hay una carga de memoria al iniciar la app de **110.2 MB** donde las tres principales fuentes de consumo son 
+- **54.3 MB** de memoria nativa, 
+- **31.4 MB** en código y 
+- **15.4 MB** de otras fuentes
 
 <img width="170" alt="Captura de pantalla 2022-11-20 a la(s) 21 12 38" src="https://user-images.githubusercontent.com/78032463/202934337-a95cfdc4-788c-40b1-adba-6b0a3f2ef26b.png">
 
@@ -41,4 +44,12 @@ En este caso se llegó ha un uso de CPU de un **20%** y **42 Threads** en compar
 
 <img width="1931" alt="Captura de pantalla 2022-11-20 a la(s) 22 17 02" src="https://user-images.githubusercontent.com/78032463/202938504-2c928776-4618-4dc2-be7c-75498c074176.png">
 
+### Uso de Memoria
 
+<img width="1508" alt="Captura de pantalla 2022-11-20 a la(s) 22 21 29" src="https://user-images.githubusercontent.com/78032463/202938780-704c2f44-82c4-483f-bb4f-7156a4daf894.png">
+
+Se observa que hay una carga de memoria al iniciar la app de **124.5 MB** donde las tres principales fuentes de consumo son 
+
+- **53.7 MB** de memoria nativa, 
+- **48.5 MB** en código y 
+- **13.2 MB** de otras fuentes
