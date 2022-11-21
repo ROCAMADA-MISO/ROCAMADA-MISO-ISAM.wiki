@@ -1,10 +1,8 @@
 ## Profiler
 
-Para las pruebas dado que no disponíamos de dispositivos físicos se hicieron con los emuladores dispuestos por Android Studio.
+Para las pruebas dado que no disponíamos de dispositivos físicos se hicieron con los emuladores dispuestos por Android Studio. Se usó el caso de la historia HU01: Consultar catálogo de álbumes. En esta historia la app va a consultar al backend por el listado de álbumes del coleccionista, se espera se descarguen la el listado y las imágenes de cada disco.
 
-# Caso 1: Pixel 4
-
-Prueba usando el emulador de Pixel 4 con el API versión 32, para la historia HU01 [Consultar catálogo de álbumes]. En esta historia la app va a consultar al backend por el listado de álbumes del coleccionista, se espera se descarguen la el listado y las imágenes de cada disco.
+# Caso 1: Pixel 4 con el API versión 32
 
 ### Uso de CPU
 
@@ -35,5 +33,5 @@ Respecto al uso de energía, esta se mantuvo en un **consumo bajo**, mostrando u
 En este caso el punto máximo de uso de red ocurre como lo esperado al presionar el botón ver álbumes donde se llega a un uso de **12kbs** de datos recibidos y **1.6 kbs** de datos enviados.
 <img width="2522" alt="Captura de pantalla 2022-11-20 a la(s) 21 27 15" src="https://user-images.githubusercontent.com/78032463/202935146-a73be0eb-f7db-4b1e-a3e3-97fc876c6970.png">
 
-# Caso 2: Pixel 2
+# Caso 2: Pixel 2 con el API versión 32
 
