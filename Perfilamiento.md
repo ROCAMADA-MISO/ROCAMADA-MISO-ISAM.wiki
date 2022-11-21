@@ -53,3 +53,13 @@ Se observa que hay una carga de memoria al iniciar la app de **124.5 MB** donde 
 - **53.7 MB** de memoria nativa, 
 - **48.5 MB** en código y 
 - **13.2 MB** de otras fuentes
+
+Luego de iniciar la aplicación el consumo baja, en el momento de ingresar a visualizar los álbumes esta ya ocupa un **total de 105.7 MB**
+
+Es superior a lo visto en el caso de Pixel 4.
+
+### Uso de Energía
+
+Respecto al uso de energía, esta se mantuvo en un **consumo bajo**, mostrando un aumento al momento de iniciar la búsqueda de los álbumes.
+
+<img width="2325" alt="Captura de pantalla 2022-11-20 a la(s) 22 27 08" src="https://user-images.githubusercontent.com/78032463/202939975-079b531f-fbe2-45ec-b476-c3e348b10b8c.png">
