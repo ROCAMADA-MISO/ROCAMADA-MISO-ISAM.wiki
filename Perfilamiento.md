@@ -28,5 +28,10 @@ Respecto al uso de energía, esta se mantuvo en un **consumo bajo**, mostrando u
 
 <img width="2489" alt="Captura de pantalla 2022-11-20 a la(s) 21 19 46" src="https://user-images.githubusercontent.com/78032463/202934816-3487c998-5b79-46c6-be8a-8506dfcacbf6.png">
 
+### Uso de Red
+
+En este caso el punto máximo de uso de red ocurre como lo esperado al presionar el botón ver álbumes donde se llega a un uso de **12kbs** de datos recibidos y **1.6 kbs** de datos enviados.
+<img width="2522" alt="Captura de pantalla 2022-11-20 a la(s) 21 27 15" src="https://user-images.githubusercontent.com/78032463/202935146-a73be0eb-f7db-4b1e-a3e3-97fc876c6970.png">
+
 
 
