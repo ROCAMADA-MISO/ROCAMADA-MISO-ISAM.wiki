@@ -35,5 +35,5 @@ Respecto al uso de energía, esta se mantuvo en un **consumo bajo**, mostrando u
 En este caso el punto máximo de uso de red ocurre como lo esperado al presionar el botón ver álbumes donde se llega a un uso de **12kbs** de datos recibidos y **1.6 kbs** de datos enviados.
 <img width="2522" alt="Captura de pantalla 2022-11-20 a la(s) 21 27 15" src="https://user-images.githubusercontent.com/78032463/202935146-a73be0eb-f7db-4b1e-a3e3-97fc876c6970.png">
 
-
+# Caso 2: Pixel 2
 
