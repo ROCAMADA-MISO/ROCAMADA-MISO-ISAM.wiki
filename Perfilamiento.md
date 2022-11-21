@@ -63,3 +63,9 @@ Es superior a lo visto en el caso de Pixel 4.
 Respecto al uso de energía, esta se mantuvo en un **consumo bajo**, mostrando un aumento al momento de iniciar la búsqueda de los álbumes.
 
 <img width="2325" alt="Captura de pantalla 2022-11-20 a la(s) 22 27 08" src="https://user-images.githubusercontent.com/78032463/202939975-079b531f-fbe2-45ec-b476-c3e348b10b8c.png">
+
+### Uso de Red
+
+En este caso el punto máximo de uso de red ocurre como lo esperado al presionar el botón ver álbumes donde se llega a un uso de **25.1kbs** de datos recibidos y **2.6 kbs** de datos enviados.
+
+<img width="2521" alt="Captura de pantalla 2022-11-20 a la(s) 22 35 41" src="https://user-images.githubusercontent.com/78032463/202942638-6b3b1049-9c9c-4305-9fc5-98e42e2379d3.png">
