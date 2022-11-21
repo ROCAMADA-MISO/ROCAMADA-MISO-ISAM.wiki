@@ -8,19 +8,25 @@ Prueba usando el emulador de Pixel 4 con el API versión 32, para la historia HU
 
 <img width="1985" alt="Captura de pantalla 2022-11-20 a la(s) 21 08 18" src="https://user-images.githubusercontent.com/78032463/202934120-dd6db815-3ba1-407a-b02a-84f65395092d.png">
 
-Se puede ver acá que en el pick de la historia se llega a un uso de 19% de CPU, además de que utilizan 39 thread
+Se puede ver acá que en el punto más alto de la historia se llega a un uso de **19% de CPU**, además de que utilizan 39 thread
 
 ### Uso de Memoria
 
 <img width="2240" alt="Captura de pantalla 2022-11-20 a la(s) 21 11 13" src="https://user-images.githubusercontent.com/78032463/202934261-8e51c17c-5a29-4fed-b7f8-271e97b45ab3.png">
 
-Se observa que hay una carga de memoria al iniciar la app de 110.2 MB donde las tres principales fuentes de consumo son 54.3 MB de memoria nativa, 31.4 MB en código y 15.4 MB de otras fuentes
+Se observa que hay una carga de memoria al iniciar la app de **110.2 MB** donde las tres principales fuentes de consumo son 54.3 MB de memoria nativa, 31.4 MB en código y 15.4 MB de otras fuentes
 
 <img width="170" alt="Captura de pantalla 2022-11-20 a la(s) 21 12 38" src="https://user-images.githubusercontent.com/78032463/202934337-a95cfdc4-788c-40b1-adba-6b0a3f2ef26b.png">
 
-Luego de iniciar la aplicación el consumo baja, en el momento de ingresar a visualizar los álbumes esta ya ocupa un total de 91.2 MB
+Luego de iniciar la aplicación el consumo baja, en el momento de ingresar a visualizar los álbumes esta ya ocupa un **total de 91.2 MB**
 
 <img width="143" alt="Captura de pantalla 2022-11-20 a la(s) 21 17 46" src="https://user-images.githubusercontent.com/78032463/202934613-a3631293-78a6-44c3-85f0-9be263c3a489.png">
+
+### Uso de Energía
+
+Respecto al uso de energía, esta se mantuvo en un **consumo bajo**, mostrando un aumento al momento de iniciar la búsqueda de los álbumes.
+
+<img width="2489" alt="Captura de pantalla 2022-11-20 a la(s) 21 19 46" src="https://user-images.githubusercontent.com/78032463/202934816-3487c998-5b79-46c6-be8a-8506dfcacbf6.png">
 
 
 
