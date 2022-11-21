@@ -69,3 +69,13 @@ Respecto al uso de energía, esta se mantuvo en un **consumo bajo**, mostrando u
 En este caso el punto máximo de uso de red ocurre como lo esperado al presionar el botón ver álbumes donde se llega a un uso de **25.1kbs** de datos recibidos y **2.6 kbs** de datos enviados.
 
 <img width="2521" alt="Captura de pantalla 2022-11-20 a la(s) 22 35 41" src="https://user-images.githubusercontent.com/78032463/202942638-6b3b1049-9c9c-4305-9fc5-98e42e2379d3.png">
+
+# Caso 3: Pixel 6 con el API versión 31
+
+### Uso de CPU
+
+Acá se puede ver que en el punto más alto de la historia se llega a un uso de **24% de CPU**, además de que utilizan **43 Threads**
+
+<img width="1857" alt="Captura de pantalla 2022-11-20 a la(s) 22 46 39" src="https://user-images.githubusercontent.com/78032463/202943619-6aca2bb2-1b77-43ca-b0a9-78c5cae23627.png">
+
+### Uso de Memoria
