@@ -33,5 +33,8 @@
 
 **Sprint 3**
 
+  * Plan de pruebas [[Plan-de-pruebas-sprint-3]]
+  * Reuniones semanales [[Bitácora]]
+  * Reflexión de estimación [[Reflexión-de-estimaciónes-sprint-2]]
   * Retrospectiva
 
