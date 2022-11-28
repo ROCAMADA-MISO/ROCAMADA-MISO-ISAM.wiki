@@ -34,12 +34,8 @@ Las pruebas se ejecutarán en los siguientes ambientes de desarrollo
 ### Escenario 1
 
 - Desde el `home` dar clic al botón `Álbums`.
-- Desde la ventana de `listar Álbumes`, dar clic en el boton ´Crear Álbum´
-- Diligenciar el campo ´Nombre´
-- Diligenciar el campo ´Cover´
-- Diligenciar el campo ´Fecha de salida´
-- Diligenciar el campo ´Descripción´
-- Diligenciar el campo ´Género´
-- Diligenciar el campo ´Record Label´
-- Dar clic en el boton ´Crear Álbum´
-- Regresar a la intefaz de listado de Álbumes
+- Desde la ventana de `listar Álbumes`, dar clic en el listado de Álbumes
+- En la interfaz del detalle del Álbum, dar clic en ´Agregar Comentarios´
+- En la interfaz de agregar comentario, seleccionar el rating (1 a 5)
+- Ingresar un comentario en el campo tipo texto
+- Dar clic al boton ´Crear Comentario´
