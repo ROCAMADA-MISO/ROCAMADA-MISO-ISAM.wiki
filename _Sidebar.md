@@ -11,12 +11,13 @@
   * [Planeación](https://youtu.be/e5Q8_2YKdM4)
   * [Diseño Interfaces con Figma](https://www.figma.com/proto/lA3Kt3A8SzEEfcQhtUoQ3g/Vinilos?node-id=11%3A89&scaling=contain&page-id=0%3A1&starting-point-node-id=11%3A89)
   * [Tablero](https://github.com/orgs/ROCAMADA-MISO/projects/1)
+  * Retrospectiva [[Retrospectiva-inception]]
 
 **Sprint 1**
 
   * Plan de pruebas [[Plan-de-pruebas-sprint-1]]
   * Arquitectura [[Arquitectura-sprint-1]]
-  * Retrospectiva [[Retrospectivas]]
+
   * Retrospectiva [Retrospectiva sprint 1](https://github.com/ROCAMADA-MISO/ROCAMADA-MISO-ISAM/wiki/Restrospectiva-(sprint-1))
 
 **Sprint 2**
