@@ -17,12 +17,13 @@
   * Plan de pruebas [[Plan-de-pruebas-sprint-1]]
   * Arquitectura [[Arquitectura-sprint-1]]
   * Retrospectiva [[Retrospectivas]]
+  * Retrospectiva [Retrospectiva sprint 1](https://github.com/ROCAMADA-MISO/ROCAMADA-MISO-ISAM/wiki/Restrospectiva-(sprint-1))
 
 **Sprint 2**
 
   * Plan de pruebas [[Plan-de-pruebas-sprint-2]]
   * Arquitectura [[Arquitectura-sprint-2]]
-  * Retrospectiva [Retrospectiva sprint 1](https://github.com/ROCAMADA-MISO/ROCAMADA-MISO-ISAM/wiki/Restrospectiva-(sprint-1))
+  * Retrospectiva sprint 2 [[Retrospectiva-Sprint-2]]
   * Reuniones semanales [[Bitácora]]
   * Reflexión de estimación [[Reflexión-de-estimaciónes]]
   * Perfilamiento [Profiler](https://github.com/ROCAMADA-MISO/ROCAMADA-MISO-ISAM/wiki/Perfilamiento)
