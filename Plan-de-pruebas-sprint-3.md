@@ -13,7 +13,7 @@ Se usará la herramienta Espresso para evaluar cada vista de la aplicación. Se 
 | Identificador          | Nombre       | Descripción     | Ptos | Tareas |Responsable|
 |------------------------|--------------|-----------------|-------------|-------------|-------------|
 | HU09 | Consultar la información detallada de álbum  | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre el  | 2 | [Detalle](https://github.com/ROCAMADA-MISO/ROCAMADA-MISO-ISAM/issues/8) | @manuelfel12|
-| HU15 | Consultar información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre el |3|[Detalle](https://github.com/ROCAMADA-MISO/ROCAMADA-MISO-ISAM/issues/15) | @DaniCastel |
+| HU15 | Consultar información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre el |3|[Detalle](https://github.com/ROCAMADA-MISO/ROCAMADA-MISO-ISAM/issues/2) | @DaniCastel |
 
 
 
