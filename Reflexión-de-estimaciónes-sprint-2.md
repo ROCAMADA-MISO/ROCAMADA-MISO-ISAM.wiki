@@ -6,3 +6,5 @@
 
 ## HU07 – Crear un álbum
  Para la HU de crear Album, se genero la funcionalidad acorde a lo definido en los criterios de aceptacion y se logro una interfaz muy similar a lo previsto en el mockup. Los tiempos y puntos de desarrollo estuvieron muy acorde al tiempo total real inventido en la implementacion. (2 SP), que equivalen aprox. a 8 horas. Las dificultades en el esta estapa del proceso estan asociadas puntualmente a desconocimiento y proceso de aprendizaje sobre el desarrollo movil.
+
+## HU02 – Consultar la información detallada de álbum
