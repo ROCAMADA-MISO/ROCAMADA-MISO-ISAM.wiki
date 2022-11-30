@@ -12,8 +12,8 @@ Se usará la herramienta Espresso para evaluar cada vista de la aplicación. Se 
 
 | Identificador          | Nombre       | Descripción     | Ptos | Tareas |Responsable|
 |------------------------|--------------|-----------------|-------------|-------------|-------------|
-| HU09 | Consultar la información detallada de álbum  | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre el  | 2 | [Detalle](https://github.com/ROCAMADA-MISO/ROCAMADA-MISO-ISAM/issues/8) | @manuelfel12|
-| HU15 | Consultar información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre el |3|[Detalle](https://github.com/ROCAMADA-MISO/ROCAMADA-MISO-ISAM/issues/2) | @DaniCastel |
+| HU09 | Comentar un álbum  | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión | 2 | [Detalle](https://github.com/ROCAMADA-MISO/ROCAMADA-MISO-ISAM/issues/8) | @manuelfel12|
+| HU15 | Agregar un álbum a un artista | Como coleccionista quiero agregar un álbum a un artista para actualizar su información |3|[Detalle](https://github.com/ROCAMADA-MISO/ROCAMADA-MISO-ISAM/issues/2) | @casc3798 |
 
 
 
@@ -39,3 +39,30 @@ Las pruebas se ejecutarán en los siguientes ambientes de desarrollo
 - En la interfaz de agregar comentario, seleccionar el rating (1 a 5)
 - Ingresar un comentario en el campo tipo texto
 - Dar clic al boton ´Crear Comentario´
+
+
+## HU15  Agregar un álbum a un artista
+
+
+### Escenario 1
+
+- Desde el `home` dar clic al botón `Músicos`.
+- En la lista de músicos, hacer click en un músico
+- En el detalle del músico debe ser visible un botón para agregar album
+- Al hacer clic en el botón `Agregar álbum`, se debe llevar a una nueva vista con la lista de álbums
+- Dar clic en un album
+- Dar clic al boton ´Asociar álbum´
+
+**Resultado Esperado: ** Acceder al detalle de un músico y ver el álbum asociado.
+
+### Escenario 2
+
+- Desde el `home` dar clic al botón `Bandas`.
+- En la lista de músicos, hacer click en ua banda
+- En el detalle de la banda debe ser visible un botón para agregar album
+- Al hacer clic en el botón `Agregar álbum`, se debe llevar a una nueva vista con la lista de álbums
+- Dar clic en un album
+- Dar clic al boton ´Asociar álbum´
+
+**Resultado Esperado: ** Acceder al detalle de una banda y ver el álbum asociado.
+
