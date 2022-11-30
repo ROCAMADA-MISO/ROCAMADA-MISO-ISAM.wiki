@@ -38,3 +38,14 @@ Como equipo nos realizamos las siguientes actividades seguimiento vía slack
 * Seguimiento a las actividades pendientes de la entrega, se distribuyeron en cada miembro del equipo
 * Se resolvieron los problemas de renderizado de imágenes de artistas y álbums
 
+# Reunión Semana 7
+Acta
+- Se listaron las actividades y entregables del sprint
+- Se asignaron responsabilidades
+- Se actualizaron los issues en el tablero
+- Manuel comenzó la Historia HU09
+- Camilo comenzó la historia HU15
+- Roberto ha revisado la accesibilidad de la aplicación
+- Daniela está complementando el plan de pruebas de las historias para concensuar los escenarios con el equipo
+- Se dará reporte general el miercoles 30 de noviembre
+
