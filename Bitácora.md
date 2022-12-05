@@ -47,5 +47,13 @@ Acta
 - Camilo comenzó la historia HU15
 - Roberto ha revisado la accesibilidad de la aplicación
 - Daniela está complementando el plan de pruebas de las historias para concensuar los escenarios con el equipo
-- Se dará reporte general el miercoles 30 de noviembre
+- Se dará reporte general el miércoles 30 de noviembre
 
+# Reunión Semana 8
+Acta
+
+- Se listaron las actividades faltantes para la entrega final
+- Se asignaron responsabilidades
+- Se actualizaron los issues en el tablero
+- Se terminaron las historias de usuarios de HU09 y HU15
+- Se revisarán las mejoras posibles a realizar sobre accesibilidad
