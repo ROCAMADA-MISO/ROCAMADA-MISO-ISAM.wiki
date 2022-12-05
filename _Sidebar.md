@@ -37,7 +37,7 @@
   * Reuniones semanales [[Bitácora]]
   * Reflexión de estimación [[Reflexión-de-estimaciónes-sprint-2]]
   * Perfilamiento [Profiler](https://github.com/ROCAMADA-MISO/ROCAMADA-MISO-ISAM/wiki/Perfilamiento)
-  * Revisión de accesibilidad [[]]
+  * Revisión de accesibilidad [[https://github.com/ROCAMADA-MISO/ROCAMADA-MISO-ISAM/wiki/Accesibilidad]]
 
 
 
