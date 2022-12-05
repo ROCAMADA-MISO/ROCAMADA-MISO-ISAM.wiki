@@ -36,8 +36,8 @@
   * Plan de pruebas [[Plan-de-pruebas-sprint-3]]
   * Reuniones semanales [[Bitácora]]
   * Reflexión de estimación [[Reflexión-de-estimaciónes-sprint-2]]
-  * Perfilamiento [Profiler](https://github.com/ROCAMADA-MISO/ROCAMADA-MISO-ISAM/wiki/Perfilamiento)
-  * Revisión de accesibilidad [[https://github.com/ROCAMADA-MISO/ROCAMADA-MISO-ISAM/wiki/Accesibilidad]]
+  * Perfilamiento [Profiler](https://github.com/ROCAMADA-MISO/ROCAMADA-MISO-ISAM/wiki/Perfilamiento-Sprint-3)
+  * Revisión de accesibilidad [Accesibilidad](https://github.com/ROCAMADA-MISO/ROCAMADA-MISO-ISAM/wiki/Accesibilidad)
 
 
 
