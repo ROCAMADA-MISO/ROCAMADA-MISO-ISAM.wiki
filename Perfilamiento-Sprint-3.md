@@ -18,10 +18,15 @@ Se observa que hay una carga de memoria al iniciar la app de 95.4 MB donde las t
 18.6 MB de memoria nativa y
 15.1 MB de otras fuentes
 
-Uso de Energía
+### Uso de Energía
 
 Respecto al uso de energía, esta se inicio bajo pero al momento de iniciar la búsqueda de los álbumes subió sobre la media, para luego mantenerse bajo el consumo.
 
 <img width="2004" alt="Captura de pantalla 2022-12-05 a la(s) 01 04 08" src="https://user-images.githubusercontent.com/78032463/205547139-b451eed9-fda0-4f71-ae7a-9d5461325bdb.png">
 
+### Uso de Red
+
+En este caso el punto máximo de uso de red ocurre como lo esperado al presionar el botón ver álbumes donde se llega a un uso de **0.8kbs** de datos recibidos y **0.1 kbs** de datos enviados.
+
+<img width="2004" alt="Captura de pantalla 2022-12-05 a la(s) 01 12 42" src="https://user-images.githubusercontent.com/78032463/205547991-6d8ca7ee-3e29-44bd-9663-460b3a51e911.png">
 
