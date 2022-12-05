@@ -40,6 +40,8 @@ Las pruebas se ejecutarán en los siguientes ambientes de desarrollo
 - Ingresar un comentario en el campo tipo texto
 - Dar clic al boton ´Crear Comentario´
 
+**Resultado Esperado: ** Crear el comentario al album en la base de datos.
+
 
 ## HU15  Agregar un álbum a un artista
 
