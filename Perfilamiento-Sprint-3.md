@@ -17,3 +17,11 @@ Se observa que hay una carga de memoria al iniciar la app de 95.4 MB donde las t
 31.8 MB en código 
 18.6 MB de memoria nativa y
 15.1 MB de otras fuentes
+
+Uso de Energía
+
+Respecto al uso de energía, esta se inicio bajo pero al momento de iniciar la búsqueda de los álbumes subió sobre la media, para luego mantenerse bajo el consumo.
+
+<img width="2004" alt="Captura de pantalla 2022-12-05 a la(s) 01 04 08" src="https://user-images.githubusercontent.com/78032463/205547139-b451eed9-fda0-4f71-ae7a-9d5461325bdb.png">
+
+
